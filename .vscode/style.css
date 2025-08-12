@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: linear-gradient(180deg, #d4d0ff, #f0c3f0);
+  --text-color: black;
+  --card-color: rgba(255, 255, 255, 0.3);
+  --card-hover: rgba(255, 255, 255, 0.6);
+}
+
+body.dark {
+  --bg-color: linear-gradient(180deg, #1f1f1f, #2d2d2d);
+  --text-color: white;
+  --card-color: rgba(255, 255, 255, 0.1);
+  --card-hover: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#container {  
+  width: 300px;
+  text-align: center;
+}
+
+#profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+#profile p {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+#switch {
+  margin: 10px 0;
+}
+
+#switch button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+ul li a {
+  display: block;
+  padding: 10px;
+  background: var(--card-color);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: background 0.3s;
+}
+
+ul li a:hover {
+  background: var(--card-hover);
+}
+
+#social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+#social-links a {
+  color: var(--text-color);
+  font-size: 22px;
+  transition: color 0.3s;
+}
+
+#social-links a:hover {
+  color: #888;
+}
